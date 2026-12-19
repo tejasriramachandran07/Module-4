@@ -12,8 +12,8 @@ To write a Python program that merges **two dictionaries** and combines their ke
 ## 🧾 Program
 
 ```python
-dict1 = {'a': 10, 'b': 20}
-dict2 = {'b': 30, 'c': 40}
+dict1 = {'a': 1, 'b': 2}
+dict2 = {'b': 3, 'c': 4}
 
 def merge(d1, d2):
     return {**d1, **d2}
@@ -23,10 +23,8 @@ print("Merged dictionary:", merge(dict1, dict2))
 
 ## Output
 
-```
-Merged dictionary: {'a': 10, 'b': 30, 'c': 40}
-```
-
-![Question-2 Output](Screenshots/Question-2.png)
+![Question-2 Output](screenshots/Question-2.png)
 
 ## Result
+
+Thus the Python program was executed successfully and the output was verified.

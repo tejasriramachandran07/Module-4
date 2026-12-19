@@ -32,25 +32,20 @@ To write a Python program that sorts a dictionary's:
 ## 🧪Program
 
 ```python
-my_dict = {'banana': 'yellow', 'apple': 'red', 'grape': 'purple', 'cherry': 'crimson'}
-
-sorted_by_keys = dict(sorted(my_dict.items()))
-sorted_by_values = dict(sorted(my_dict.items(), key=lambda item: item[1]))
-
-print("Original dictionary:", my_dict)
-print("Sorted by keys:", sorted_by_keys)
-print("Sorted by values:", sorted_by_values)
+d = {'banana': 'yellow', 'apple': 'red', 'grape': 'purple', 'cherry': 'crimson'}
+print("Original:", d)
+by_keys = dict(sorted(d.items()))
+print("Sorted by keys:", by_keys)
+by_values = dict(sorted(d.items(), key=lambda item: item[1]))
+print("Sorted by values:", by_values)
 ```
+
+Add Code here
 
 ## Sample Output
 
-```
-Original dictionary: {'banana': 'yellow', 'apple': 'red', 'grape': 'purple', 'cherry': 'crimson'}
-Sorted by keys: {'apple': 'red', 'banana': 'yellow', 'cherry': 'crimson', 'grape': 'purple'}
-Sorted by values: {'cherry': 'crimson', 'grape': 'purple', 'apple': 'red', 'banana': 'yellow'}
-```
-
-![Question-3 Output](Screenshots/Question-3.png)
+![Question-3 Output](screenshots/Question-3.png)
 
 ## Result
 
+Thus the Python program was executed successfully and the output was verified.

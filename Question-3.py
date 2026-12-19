@@ -1,8 +1,6 @@
-my_dict = {'banana': 'yellow', 'apple': 'red', 'grape': 'purple', 'cherry': 'crimson'}
-
-sorted_by_keys = dict(sorted(my_dict.items()))
-sorted_by_values = dict(sorted(my_dict.items(), key=lambda item: item[1]))
-
-print("Original dictionary:", my_dict)
-print("Sorted by keys:", sorted_by_keys)
-print("Sorted by values:", sorted_by_values)
+d = {'banana': 'yellow', 'apple': 'red', 'grape': 'purple', 'cherry': 'crimson'}
+print("Original:", d)
+by_keys = dict(sorted(d.items()))
+print("Sorted by keys:", by_keys)
+by_values = dict(sorted(d.items(), key=lambda item: item[1]))
+print("Sorted by values:", by_values)

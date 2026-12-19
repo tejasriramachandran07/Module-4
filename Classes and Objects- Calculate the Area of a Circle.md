@@ -20,18 +20,15 @@ class cse:
         area = math.pi * r * r
         print("Area of circle:", round(area, 2))
 
-r = float(input("Enter the radius of the circle: "))
+r = float(input("Enter radius: "))
 obj = cse()
 obj.mech(r)
 ```
 
 ## Output
 
-```
-Enter the radius of the circle: 5
-Area of circle: 78.54
-```
-
-![Question-1 Output](Screenshots/Question-1.png)
+![Question-1 Output](screenshots/Question-1.png)
 
 ## Result
+
+Thus the Python program was executed successfully and the output was verified.

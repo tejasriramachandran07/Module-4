@@ -13,20 +13,17 @@ To write a Python program that handles an **IndexError** when trying to access a
 ## 🧾 Program
 
 ```python
-list1 = [10, 20, 30, 40]
-
+list1 = [10, 20, 30]
 try:
-    print("Element at index 5:", list1[5])
+    print(list1[5])
 except IndexError:
     print("You're out of list range")
 ```
 
 ## Output
 
-```
-You're out of list range
-```
-
-![Question-4 Output](Screenshots/Question-4.png)
+![Question-4 Output](screenshots/Question-4.png)
 
 ## Result
+
+Thus the Python program was executed successfully and the output was verified.

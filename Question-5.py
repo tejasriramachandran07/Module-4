@@ -1,9 +1,7 @@
-file = open("story.txt", "r")
+f = open("story.txt", "r")
 count = 0
-
-for line in file:
-    if not line.startswith('T'):
-        count = count + 1
-
-file.close()
+for line in f:
+    if line[0] != 'T':
+        count += 1
+f.close()
 print("Number of lines not starting with 'T':", count)

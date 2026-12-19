@@ -5,6 +5,6 @@ class cse:
         area = math.pi * r * r
         print("Area of circle:", round(area, 2))
 
-r = float(input("Enter the radius of the circle: "))
+r = float(input("Enter radius: "))
 obj = cse()
 obj.mech(r)

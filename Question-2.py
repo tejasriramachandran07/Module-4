@@ -1,5 +1,5 @@
-dict1 = {'a': 10, 'b': 20}
-dict2 = {'b': 30, 'c': 40}
+dict1 = {'a': 1, 'b': 2}
+dict2 = {'b': 3, 'c': 4}
 
 def merge(d1, d2):
     return {**d1, **d2}
